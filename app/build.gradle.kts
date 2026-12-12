@@ -10,8 +10,8 @@ android {
         applicationId = "com.finrw.musicisme"
         minSdk = 24
         targetSdk = 34
-        versionCode = 1
-        versionName = "0.1"
+        versionCode = 2
+        versionName = "0.2"
     }
 
     // Kunci tanda tangan tetap, supaya APK versi baru bisa menimpa versi lama
